@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Macondo&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(72, 166, 243);
+}
+
+.heading {
+    text-align: center;
+    font-size: 5rem;
+    font-family: "Macondo", cursive;
+    color: orange;
+}
+.omelette{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.comment{
+    text-align: center;
+    color: rgb(255, 228, 74);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+
+.things_needed{
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(53, 196, 76);
+}
+
+.container{
+    text-align: center;
+}
+
+ul.list{
+    display: inline-block;
+    text-align: left;
+}
+
+
+.instructions{
+    text-align: center;
+    color: rgb(175, 25, 25);
+    font-size: 2rem;
+}
+.table{
+    margin-left: auto;
+    margin-right: auto; 
+    margin-bottom: 1rem;
+}
+
+
+.footer{
+    text-align: center;
+}
